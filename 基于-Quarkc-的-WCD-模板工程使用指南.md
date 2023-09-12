@@ -1,5 +1,3 @@
-# 基于 Quarkc 的 WCD 模板工程使用指南
-
 [web-component-development](https://github.com/OSpoon/web-component-development) 是基于 **Quarkc** 跨端组件的开发模板工程,您可以基于本工程构建跨技术栈/无框架的组件，满足个性化需求。
 
 相比于 **Quarkc** 提供的 `template-quarkc-component-ts` 模板做了如下调整:
